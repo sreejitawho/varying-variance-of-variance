@@ -1,0 +1,8 @@
+
+.DS_Store
+ICs_Quijote/
+groups_003/
+snaps/
+*.npy
+*.npz
+inputspec_ics.txt
